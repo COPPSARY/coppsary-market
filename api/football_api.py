@@ -4,8 +4,12 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta
 
-API_KEY = os.environ.get("FOOTBALL_API_KEY", "ft_cmarket_667754284d1a8d2605cc3cca2877b1362cc2de1c")
-BASE_URL = os.environ.get("FOOTBALL_API_BASE", "https://api.kickoffapi.com")
+from dotenv import load_dotenv
+
+load_dotenv()
+
+API_KEY = os.environ.get("FOOTBALL_API_KEY", "")
+BASE_URL = os.environ.get("FOOTBALL_API_BASE", "")
 
 WC_LEAGUE_ID = int(os.environ.get("WC_LEAGUE_ID", "1"))
 WC_SEASON = int(os.environ.get("WC_SEASON", "2026"))

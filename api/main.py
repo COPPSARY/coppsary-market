@@ -9,6 +9,10 @@ import urllib.request
 from pathlib import Path
 from typing import Optional
 
+from dotenv import load_dotenv
+
+load_dotenv()
+
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
