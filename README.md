@@ -42,6 +42,7 @@ Open `http://localhost:3000`. The frontend talks to `http://localhost:8000` by d
 | `FOOTBALL_API_BASE` | `https://api.kickoffapi.com` | Football API base URL |
 | `WC_LEAGUE_ID` | `1` | League ID for World Cup fixtures |
 | `WC_SEASON` | `2026` | Season year |
+| `OPENWEATHER_API_KEY` | *(none)* | API key for openweathermap.org (weather forecasts) |
 | `NEXT_PUBLIC_API_URL` | `http://localhost:8000` | Backend URL for the frontend |
 
 ## How Past Predictions Work
